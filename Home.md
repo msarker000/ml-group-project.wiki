@@ -1,1 +1,1 @@
-Welcome to the ml-group-project wiki!
+Welcome to the Machine Learning Group project wiki!
